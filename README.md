@@ -7,20 +7,20 @@
 
 # HIVEMQ CLUSTER CONNECTIONS
 WOKWI (PUBLISH)
-- USERNAME: WokwiUser <br/>
-- PASSWORD: WokwiPassw0rd
+- USERNAME: <br/>
+- PASSWORD:
 
 HIVEMQ (PUBLISH-SUBSCRIBE)
-- USERNAME: HiveMQUser <br/>
-- PASSWORD: HiveMQPassw0rd
-
+- USERNAME: <br/>
+- PASSWORD:
+- 
 SERVER (SUBSCRIBE)
-- USERNAME: ServerUser <br/>
-- PASSWORD: ServerPassw0rd
+- USERNAME: <br/>
+- PASSWORD: 
 
 FRONT (SUBSCRIBE)
-- USERNAME: FrontUser <br/>
-- PASSWORD: FrontPassw0rd
+- USERNAME: <br/>
+- PASSWORD: 
 
 # TOPICS
 - NAME: topic_sensor_loadcell
